@@ -57,7 +57,8 @@
     <tr><th>What</th><th>Why</th></tr>
     <tr><td><b>Your email address</b> and a scrambled (hashed) copy of your password</td><td>To create your account and sign you in. We send a one-time code to your email.</td></tr>
     <tr><td><b>Your goal</b>: its name and target amount</td><td>To show your progress ring and milestones.</td></tr>
-    <tr><td><b>Each pause</b>: the store's website, the purchase amount, the time, and your choice (Divert it, Sleep on it or Buy it)</td><td>To show your wins, streaks and history, and to improve Divert.</td></tr>
+    <tr><td><b>Why you use Divert</b> (optional): the reason you pick, like “Build wealth” or “Shop more intentionally”</td><td>To match your coaching messages to what you care about. It is sent with each pause so the message fits you.</td></tr>
+    <tr><td><b>Each pause</b>: the store's website, the purchase amount, the time, whether it was a pay-later checkout (like Affirm or Klarna), whether you arrived from a creator or social media link (yes or no only), whether you said you carry a credit card balance (yes or no), and your choice (Divert it, Sleep on it or Buy it)</td><td>To show your wins, streaks and history, and to improve Divert.</td></tr>
     <tr><td><b>Your answer to “Did you move it?”</b> after you choose Divert it</td><td>To show how much you've actually moved to savings.</td></tr>
     <tr><td><b>Linked bank data</b>, only if you choose to link one (currently a test bank only)</td><td>To show spending patterns. Bank access keys are stored encrypted.</td></tr>
     <tr><td><b>Subscription status</b>, if you upgrade</td><td>To turn on premium features. Payments are handled by Stripe; we never see your card number.</td></tr>
@@ -68,8 +69,10 @@
   <h2>What stays on your device</h2>
   <ul>
     <li>Your Divert settings (on/off, minimum purchase to pause).</li>
-    <li><b>Creator and social link detection.</b> If you arrive at a store from an influencer or affiliate link, or from a social app, Divert notes that on your device for up to 48 hours so the pause can mention it. This is never sent to our servers.</li>
+    <li><b>Creator and social link detection.</b> If you arrive at a store from an influencer or affiliate link, or from a social app, Divert notes that on your device for up to 48 hours so the pause can mention it. Only a yes or no is saved with the pause; the link, the creator’s name and the page are never sent to our servers.</li>
     <li>Reminders for the “Did you move it?” question.</li>
+    <li>If our server is slow to answer, a pause is briefly kept on your device and sent as soon as it can be.</li>
+    <li>Your answer to “Do you usually carry a credit card balance?” It chooses which reminder the pause shows. Only a yes or no is saved with each pause, so we can see how well Divert helps people with card balances.</li>
   </ul>
 </div>
 
@@ -84,7 +87,7 @@
 
 <div class="card">
   <h2>AI coaching</h2>
-  <p>If you have premium coaching, Divert sends the store name, the purchase amount, your goal's name and progress, and how often you've paused at that store to an AI service (Anthropic) to write the short coaching message you see. It does not include your name or email. Without premium, a standard message is shown instead.</p>
+  <p>If you have premium coaching, Divert sends the store name, the purchase amount, your goal's name and progress, how often you've paused at that store, and the reason you picked for using Divert (if you chose one) to an AI service (Anthropic) to write the short coaching message you see. It does not include your name or email. Without premium, a standard message is shown instead.</p>
 </div>
 
 <div class="card">
